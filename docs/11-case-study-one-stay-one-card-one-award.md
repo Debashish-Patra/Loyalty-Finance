@@ -2,9 +2,9 @@
 
 [Back to the README](../README.md) · [Previous: limits and sources](10-limits-and-sources.md)
 
-This case follows an invented member through an invented hotel program. It shows how the concepts in the earlier docs behave over time, and what changes when data moves in near real time instead of in batches.
+This case follows an invented member through an invented hotel program. It shows what changes when data moves in near real time instead of in batches.
 
-Every name, rate and number here is made up. The accounting is simplified for teaching. The batch-versus-real-time reasoning is a worked example, not a finding from the source documents, although it lines up with the target capabilities those documents describe: near real-time feeds, a single status from creation to settlement, and flexible charge-out timing.
+Every name, rate and number here is made up. The accounting is simplified for teaching. The batch-versus-real-time reasoning is a worked example, although it lines up with the target capabilities: near real-time feeds, a single status from creation to settlement, and flexible charge-out timing.
 
 ## The cast and the rules
 
